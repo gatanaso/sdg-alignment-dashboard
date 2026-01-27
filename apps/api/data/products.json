@@ -1,0 +1,505 @@
+[
+  {
+    "id": "ROOT",
+    "name": "All Products & Services",
+    "parentId": null,
+    "alignment": []
+  },
+  {
+    "id": "FOOD",
+    "name": "Food & Agriculture",
+    "parentId": "ROOT",
+    "alignment": []
+  },
+  {
+    "id": "FRUITS",
+    "name": "Fruits & Vegetables",
+    "parentId": "FOOD",
+    "alignment": [
+      {
+        "sdgId": "ZERO_HUNGER",
+        "alignment": "aligned",
+        "rationale": "Contributes to food security and nutrition"
+      }
+    ]
+  },
+  {
+    "id": "APPLES",
+    "name": "Apples",
+    "parentId": "FRUITS",
+    "alignment": []
+  },
+  {
+    "id": "PEARS",
+    "name": "Pears",
+    "parentId": "FRUITS",
+    "alignment": []
+  },
+  {
+    "id": "ORGANIC_BERRIES",
+    "name": "Organic Berries",
+    "parentId": "FRUITS",
+    "alignment": [
+      {
+        "sdgId": "ZERO_HUNGER",
+        "alignment": "strongly aligned",
+        "rationale": "Organic farming supports sustainable food systems"
+      },
+      {
+        "sdgId": "RESPONSIBLE_CONSUMPTION_AND_PRODUCTION",
+        "alignment": "strongly aligned",
+        "rationale": "Sustainable agricultural practices"
+      },
+      {
+        "sdgId": "LIFE_ON_LAND",
+        "alignment": "aligned",
+        "rationale": "Organic farming protects soil and biodiversity"
+      }
+    ]
+  },
+  {
+    "id": "PROCESSED_FOODS",
+    "name": "Processed Foods",
+    "parentId": "FOOD",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "misaligned",
+        "rationale": "Often high in sugar, salt, unhealthy fats"
+      }
+    ]
+  },
+  {
+    "id": "SUGARY_SNACKS",
+    "name": "Sugary Snacks & Confectionery",
+    "parentId": "PROCESSED_FOODS",
+    "alignment": []
+  },
+  {
+    "id": "HEALTHY_CEREALS",
+    "name": "Healthy Whole Grain Cereals",
+    "parentId": "PROCESSED_FOODS",
+    "alignment": [
+      {
+        "sdgId": "ZERO_HUNGER",
+        "alignment": "aligned",
+        "rationale": "Nutritious food option"
+      },
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "aligned",
+        "rationale": "Supports healthy diet, overrides parent category"
+      }
+    ]
+  },
+  {
+    "id": "MEAT",
+    "name": "Meat Products",
+    "parentId": "FOOD",
+    "alignment": []
+  },
+  {
+    "id": "BEEF",
+    "name": "Beef & Cattle Products",
+    "parentId": "MEAT",
+    "alignment": [
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "strongly misaligned",
+        "rationale": "High greenhouse gas emissions from cattle"
+      },
+      {
+        "sdgId": "LIFE_ON_LAND",
+        "alignment": "misaligned",
+        "rationale": "Deforestation for grazing land"
+      },
+      {
+        "sdgId": "CLEAN_WATER_AND_SANITATION",
+        "alignment": "misaligned",
+        "rationale": "High water consumption"
+      }
+    ]
+  },
+  {
+    "id": "PLANT_BASED_MEAT",
+    "name": "Plant-Based Meat Alternatives",
+    "parentId": "MEAT",
+    "alignment": [
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "strongly aligned",
+        "rationale": "Much lower carbon footprint than animal meat"
+      },
+      {
+        "sdgId": "RESPONSIBLE_CONSUMPTION_AND_PRODUCTION",
+        "alignment": "aligned",
+        "rationale": "More sustainable protein production"
+      },
+      {
+        "sdgId": "ZERO_HUNGER",
+        "alignment": "aligned",
+        "rationale": "Efficient protein source"
+      }
+    ]
+  },
+  {
+    "id": "ENERGY",
+    "name": "Energy",
+    "parentId": "ROOT",
+    "alignment": []
+  },
+  {
+    "id": "RENEWABLE",
+    "name": "Renewable Energy",
+    "parentId": "ENERGY",
+    "alignment": [
+      {
+        "sdgId": "AFFORDABLE_AND_CLEAN_ENERGY",
+        "alignment": "strongly aligned",
+        "rationale": "Clean, sustainable energy"
+      },
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "strongly aligned",
+        "rationale": "Reduces carbon emissions"
+      },
+      {
+        "sdgId": "INDUSTRY_INNOVATION_AND_INFRASTRUCTURE",
+        "alignment": "aligned",
+        "rationale": "Sustainable infrastructure"
+      }
+    ]
+  },
+  {
+    "id": "SOLAR_PANELS",
+    "name": "Solar Panels & Equipment",
+    "parentId": "RENEWABLE",
+    "alignment": []
+  },
+  {
+    "id": "WIND_TURBINES",
+    "name": "Wind Turbines & Equipment",
+    "parentId": "RENEWABLE",
+    "alignment": []
+  },
+  {
+    "id": "FOSSIL_FUELS",
+    "name": "Fossil Fuels",
+    "parentId": "ENERGY",
+    "alignment": [
+      {
+        "sdgId": "AFFORDABLE_AND_CLEAN_ENERGY",
+        "alignment": "misaligned",
+        "rationale": "Non-renewable energy source"
+      },
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "strongly misaligned",
+        "rationale": "Major contributor to climate change"
+      },
+      {
+        "sdgId": "LIFE_BELOW_WATER",
+        "alignment": "misaligned",
+        "rationale": "Ocean acidification from CO2"
+      },
+      {
+        "sdgId": "LIFE_ON_LAND",
+        "alignment": "misaligned",
+        "rationale": "Extraction damages ecosystems"
+      }
+    ]
+  },
+  {
+    "id": "COAL",
+    "name": "Coal Mining & Products",
+    "parentId": "FOSSIL_FUELS",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly misaligned",
+        "rationale": "Air pollution causes respiratory diseases"
+      }
+    ]
+  },
+  {
+    "id": "NATURAL_GAS",
+    "name": "Natural Gas",
+    "parentId": "FOSSIL_FUELS",
+    "alignment": [
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "misaligned",
+        "rationale": "Lower emissions than coal but still fossil fuel"
+      }
+    ]
+  },
+  {
+    "id": "TOBACCO",
+    "name": "Tobacco Products",
+    "parentId": "ROOT",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly misaligned",
+        "rationale": "Direct cause of cancer and disease"
+      }
+    ]
+  },
+  {
+    "id": "CIGARETTES",
+    "name": "Cigarettes",
+    "parentId": "TOBACCO",
+    "alignment": []
+  },
+  {
+    "id": "FINANCIAL_SERVICES",
+    "name": "Financial Services",
+    "parentId": "ROOT",
+    "alignment": []
+  },
+  {
+    "id": "GREEN_BONDS",
+    "name": "Green Bonds & Sustainable Finance",
+    "parentId": "FINANCIAL_SERVICES",
+    "alignment": [
+      {
+        "sdgId": "CLIMATE_ACTION",
+        "alignment": "strongly aligned",
+        "rationale": "Finances climate mitigation projects"
+      },
+      {
+        "sdgId": "AFFORDABLE_AND_CLEAN_ENERGY",
+        "alignment": "aligned",
+        "rationale": "Often funds renewable energy"
+      },
+      {
+        "sdgId": "INDUSTRY_INNOVATION_AND_INFRASTRUCTURE",
+        "alignment": "aligned",
+        "rationale": "Finances sustainable infrastructure"
+      },
+      {
+        "sdgId": "PARTNERSHIPS_FOR_THE_GOALS",
+        "alignment": "aligned",
+        "rationale": "Mobilizes capital for SDGs"
+      }
+    ]
+  },
+  {
+    "id": "GENERAL_BANKING",
+    "name": "General Banking Services",
+    "parentId": "FINANCIAL_SERVICES",
+    "alignment": []
+  },
+  {
+    "id": "MICROFINANCE",
+    "name": "Microfinance & Financial Inclusion",
+    "parentId": "FINANCIAL_SERVICES",
+    "alignment": [
+      {
+        "sdgId": "NO_POVERTY",
+        "alignment": "strongly aligned",
+        "rationale": "Provides financial access to the poor"
+      },
+      {
+        "sdgId": "DECENT_WORK_AND_ECONOMIC_GROWTH",
+        "alignment": "aligned",
+        "rationale": "Enables economic participation"
+      },
+      {
+        "sdgId": "GENDER_EQUALITY",
+        "alignment": "aligned",
+        "rationale": "Often focuses on women entrepreneurs"
+      },
+      {
+        "sdgId": "REDUCED_INEQUALITIES",
+        "alignment": "aligned",
+        "rationale": "Reduces financial inequality"
+      }
+    ]
+  },
+  {
+    "id": "HEALTHCARE",
+    "name": "Healthcare",
+    "parentId": "ROOT",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "aligned",
+        "rationale": "Supports health and well-being"
+      }
+    ]
+  },
+  {
+    "id": "ESSENTIAL_MEDICINES",
+    "name": "Essential Medicines",
+    "parentId": "HEALTHCARE",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly aligned",
+        "rationale": "Life-saving treatments"
+      }
+    ]
+  },
+  {
+    "id": "VACCINES",
+    "name": "Vaccines",
+    "parentId": "HEALTHCARE",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly aligned",
+        "rationale": "Prevents disease, saves lives"
+      }
+    ]
+  },
+  {
+    "id": "COSMETIC_SURGERY",
+    "name": "Elective Cosmetic Surgery",
+    "parentId": "HEALTHCARE",
+    "alignment": [
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "misaligned",
+        "rationale": "No health benefit, consumes medical resources"
+      }
+    ]
+  },
+  {
+    "id": "EDUCATION",
+    "name": "Education Services",
+    "parentId": "ROOT",
+    "alignment": [
+      {
+        "sdgId": "QUALITY_EDUCATION",
+        "alignment": "aligned",
+        "rationale": "Supports quality education"
+      }
+    ]
+  },
+  {
+    "id": "PRIMARY_EDUCATION",
+    "name": "Primary & Secondary Education",
+    "parentId": "EDUCATION",
+    "alignment": [
+      {
+        "sdgId": "QUALITY_EDUCATION",
+        "alignment": "strongly aligned",
+        "rationale": "Foundational education for all"
+      },
+      {
+        "sdgId": "REDUCED_INEQUALITIES",
+        "alignment": "aligned",
+        "rationale": "Reduces inequality through education access"
+      }
+    ]
+  },
+  {
+    "id": "VOCATIONAL_TRAINING",
+    "name": "Vocational Training",
+    "parentId": "EDUCATION",
+    "alignment": [
+      {
+        "sdgId": "QUALITY_EDUCATION",
+        "alignment": "strongly aligned",
+        "rationale": "Practical skills development"
+      },
+      {
+        "sdgId": "DECENT_WORK_AND_ECONOMIC_GROWTH",
+        "alignment": "aligned",
+        "rationale": "Improves employability"
+      }
+    ]
+  },
+  {
+    "id": "WATER",
+    "name": "Water Services",
+    "parentId": "ROOT",
+    "alignment": []
+  },
+  {
+    "id": "WATER_TREATMENT",
+    "name": "Water Treatment & Purification",
+    "parentId": "WATER",
+    "alignment": [
+      {
+        "sdgId": "CLEAN_WATER_AND_SANITATION",
+        "alignment": "strongly aligned",
+        "rationale": "Clean water access"
+      },
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "aligned",
+        "rationale": "Prevents waterborne diseases"
+      }
+    ]
+  },
+  {
+    "id": "BOTTLED_WATER",
+    "name": "Bottled Water",
+    "parentId": "WATER",
+    "alignment": [
+      {
+        "sdgId": "CLEAN_WATER_AND_SANITATION",
+        "alignment": "misaligned",
+        "rationale": "Privatizes water, plastic waste"
+      },
+      {
+        "sdgId": "RESPONSIBLE_CONSUMPTION_AND_PRODUCTION",
+        "alignment": "misaligned",
+        "rationale": "Single-use plastic"
+      },
+      {
+        "sdgId": "LIFE_BELOW_WATER",
+        "alignment": "misaligned",
+        "rationale": "Plastic pollution in oceans"
+      }
+    ]
+  },
+  {
+    "id": "WEAPONS",
+    "name": "Weapons & Defense",
+    "parentId": "ROOT",
+    "alignment": [
+      {
+        "sdgId": "PEACE_JUSTICE_AND_STRONG_INSTITUTIONS",
+        "alignment": "misaligned",
+        "rationale": "Can undermine peace"
+      }
+    ]
+  },
+  {
+    "id": "CIVILIAN_FIREARMS",
+    "name": "Civilian Firearms",
+    "parentId": "WEAPONS",
+    "alignment": [
+      {
+        "sdgId": "PEACE_JUSTICE_AND_STRONG_INSTITUTIONS",
+        "alignment": "strongly misaligned",
+        "rationale": "Associated with violence"
+      },
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly misaligned",
+        "rationale": "Gun violence health impact"
+      }
+    ]
+  },
+  {
+    "id": "CLUSTER_MUNITIONS",
+    "name": "Cluster Munitions & Landmines",
+    "parentId": "WEAPONS",
+    "alignment": [
+      {
+        "sdgId": "PEACE_JUSTICE_AND_STRONG_INSTITUTIONS",
+        "alignment": "strongly misaligned",
+        "rationale": "Banned by international treaty"
+      },
+      {
+        "sdgId": "GOOD_HEALTH_AND_WELLBEING",
+        "alignment": "strongly misaligned",
+        "rationale": "Indiscriminate harm to civilians"
+      }
+    ]
+  }
+]

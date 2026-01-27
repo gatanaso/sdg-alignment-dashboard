@@ -1,0 +1,96 @@
+[
+  {
+    "id": "GREEN_VALLEY_FARMS",
+    "name": "Green Valley Farms",
+    "description": "Organic produce company focused on sustainable agriculture",
+    "revenueMix": [
+      { "productId": "ORGANIC_BERRIES", "revenueShare": 0.6 },
+      { "productId": "APPLES", "revenueShare": 0.3 },
+      { "productId": "PEARS", "revenueShare": 0.1 }
+    ]
+  },
+  {
+    "id": "BIG_FOOD_CORP",
+    "name": "Big Food Corp",
+    "description": "Large diversified food conglomerate",
+    "revenueMix": [
+      { "productId": "SUGARY_SNACKS", "revenueShare": 0.5 },
+      { "productId": "BEEF", "revenueShare": 0.3 },
+      { "productId": "HEALTHY_CEREALS", "revenueShare": 0.2 }
+    ]
+  },
+  {
+    "id": "MIXED_ENERGY_INC",
+    "name": "Mixed Energy Inc",
+    "description": "Energy company transitioning from fossil fuels to renewables",
+    "revenueMix": [
+      { "productId": "SOLAR_PANELS", "revenueShare": 0.4 },
+      { "productId": "NATURAL_GAS", "revenueShare": 0.35 },
+      { "productId": "COAL", "revenueShare": 0.25 }
+    ]
+  },
+  {
+    "id": "DIVERSIFIED_HOLDINGS",
+    "name": "Diversified Holdings Ltd",
+    "description": "Conglomerate with varied portfolio including controversial segments",
+    "revenueMix": [
+      { "productId": "GREEN_BONDS", "revenueShare": 0.25 },
+      { "productId": "GENERAL_BANKING", "revenueShare": 0.25 },
+      { "productId": "PLANT_BASED_MEAT", "revenueShare": 0.25 },
+      { "productId": "CIGARETTES", "revenueShare": 0.25 }
+    ]
+  },
+  {
+    "id": "PURE_SOLAR_CO",
+    "name": "Pure Solar Co",
+    "description": "100% focused on solar energy equipment",
+    "revenueMix": [{ "productId": "SOLAR_PANELS", "revenueShare": 1.0 }]
+  },
+  {
+    "id": "GLOBAL_PHARMA",
+    "name": "Global Pharma Inc",
+    "description": "Pharmaceutical company with mixed portfolio",
+    "revenueMix": [
+      { "productId": "VACCINES", "revenueShare": 0.35 },
+      { "productId": "ESSENTIAL_MEDICINES", "revenueShare": 0.45 },
+      { "productId": "COSMETIC_SURGERY", "revenueShare": 0.2 }
+    ]
+  },
+  {
+    "id": "IMPACT_FINANCE",
+    "name": "Impact Finance Group",
+    "description": "Financial services focused on sustainable and inclusive finance",
+    "revenueMix": [
+      { "productId": "GREEN_BONDS", "revenueShare": 0.4 },
+      { "productId": "MICROFINANCE", "revenueShare": 0.35 },
+      { "productId": "GENERAL_BANKING", "revenueShare": 0.25 }
+    ]
+  },
+  {
+    "id": "EDUCATION_FIRST",
+    "name": "Education First International",
+    "description": "Global education services provider",
+    "revenueMix": [
+      { "productId": "PRIMARY_EDUCATION", "revenueShare": 0.6 },
+      { "productId": "VOCATIONAL_TRAINING", "revenueShare": 0.4 }
+    ]
+  },
+  {
+    "id": "WATER_SOLUTIONS",
+    "name": "Water Solutions Corp",
+    "description": "Water industry company with mixed approach",
+    "revenueMix": [
+      { "productId": "WATER_TREATMENT", "revenueShare": 0.55 },
+      { "productId": "BOTTLED_WATER", "revenueShare": 0.45 }
+    ]
+  },
+  {
+    "id": "CONTROVERSIAL_DEFENSE",
+    "name": "Controversial Defense Industries",
+    "description": "Defense contractor (worst-case test scenario)",
+    "revenueMix": [
+      { "productId": "CLUSTER_MUNITIONS", "revenueShare": 0.6 },
+      { "productId": "CIVILIAN_FIREARMS", "revenueShare": 0.4 }
+    ]
+  }
+]
