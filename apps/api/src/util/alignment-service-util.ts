@@ -100,18 +100,6 @@ export function getAlignmentWeight(alignment: AlignmentLevel): number {
   }
 }
 
-export function getAssessment(score: number): string {
-  if (score > 0.5) {
-    return 'Strongly Contributing';
-  } else if (score > 0) {
-    return 'Contributing';
-  } else if (score > -0.5) {
-    return 'Harming';
-  } else {
-    return 'Strongly Harming';
-  }
-}
-
 export function chunk<T>(array: T[], size: number): T[][] {
   const chunks: T[][] = [];
   for (let i = 0; i < array.length; i += size) {
