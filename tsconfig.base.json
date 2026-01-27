@@ -16,6 +16,12 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@sdg-alignment/source"]
+    "customConditions": ["@sdg-alignment/source"],
+    "noUncheckedIndexedAccess": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@sdg-alignment/shared-types": ["libs/shared-types/src/index.ts"]
+    }
   }
 }
